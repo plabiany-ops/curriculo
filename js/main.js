@@ -397,14 +397,17 @@ function renderIdioms() {
 function renderContact() {
   const box = $("#contactGrid");
   box.innerHTML = CONTACT.map((c) => {
+    const isWebsite = c.labelKey === "contact.website";
+    const value = isWebsite ? "Em construção... Em Breve você verá" : c.value;
+
     const inner = `
       <span class="contact-ico">${ICONS[c.icon]}</span>
       <span>
         <small>${t(c.labelKey)}</small>
-        <strong>${c.value}</strong>
+        <strong>${value}</strong>
       </span>`;
-    return c.href
-      ? `<a class="contact-item" href="${c.href}" target="_blank" rel="noopener noreferrer" aria-label="${t(c.labelKey)}: ${c.value}">${inner}</a>`
+    return c.href && !isWebsite
+      ? `<a class="contact-item" href="${c.href}" target="_blank" rel="noopener noreferrer" aria-label="${t(c.labelKey)}: ${value}">${inner}</a>`
       : `<div class="contact-item">${inner}</div>`;
   }).join("");
 }
