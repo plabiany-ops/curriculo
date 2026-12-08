@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Currículo de Plabiany Rodrigo Acosta — Engenheiro de IA Generativa, Machine Learning, Visão Computacional, Cientista de Dados e Deep Learning." />
+  <meta property="og:title" content="Plabiany Rodrigo Acosta — IA & Visão Computacional" />
+  <meta property="og:description" content="Projeto em destaque: rede neural que detecta a doença olho-de-rã na soja com 90% de acurácia (WVC 2018). Trajetória de IA aplicada em Ambev Tech, Ecotrace e Pix Force/Petrobras." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://plabiany-ops.github.io/curriculo/" />
+  <meta property="og:image" content="https://plabiany-ops.github.io/curriculo/assets/img/folha-deteccao.jpg" />
   <title>Plabiany Rodrigo Acosta — Currículo</title>
   <link rel="icon" type="image/jpeg" href="assets/picture.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,6 +38,7 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+        <a href="#projeto" data-i18n="nav.featured">Projeto</a>
         <a href="#sobre" data-i18n="nav.about">Sobre</a>
         <a href="#formacao" data-i18n="nav.education">Formação</a>
         <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
@@ -102,6 +108,62 @@
 
       <div class="container">
         <ul class="hero-stats" id="heroStats"></ul>
+      </div>
+    </section>
+
+    <!-- ================= PROJETO EM DESTAQUE ================= -->
+    <section class="section featured" id="projeto">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index" data-i18n="case.eyebrow">★ Projeto em destaque</span>
+          <h2 class="section-title" data-i18n="case.title">Olho-de-rã na soja: quando o computador aprende a enxergar a doença</h2>
+          <p class="section-sub" data-i18n="case.lead">Uma doença que mancha as folhas da soja e derruba a produção encontrou um adversário inesperado: uma rede neural treinada para pintar, ponto por ponto, onde está o problema.</p>
+        </div>
+
+        <div class="case-grid">
+          <figure class="case-figure">
+            <div class="case-slider" id="caseSlider">
+              <img class="case-img" src="assets/img/folha-deteccao.jpg" alt="Mesma folha de soja com cada mancha doente pintada de vermelho pela rede neural" data-i18n-alt="case.imgAfterAlt" width="900" height="900" loading="lazy" decoding="async" />
+              <div class="case-top" aria-hidden="true">
+                <img class="case-img" src="assets/img/folha-original.jpg" alt="" width="900" height="900" loading="lazy" decoding="async" />
+              </div>
+              <span class="case-label case-label-esq" data-i18n="case.before">Foto original</span>
+              <span class="case-label case-label-dir" data-i18n="case.after">Detecção da IA</span>
+              <div class="case-handle" aria-hidden="true"><span>⇔</span></div>
+              <input type="range" id="caseRange" min="0" max="100" value="50" step="1" data-i18n-aria="case.sliderLabel" aria-label="Arraste para comparar a foto original com a detecção da doença na folha de soja" />
+            </div>
+            <figcaption class="case-caption" data-i18n="case.caption">Arraste a barrinha: à esquerda, a folha como a câmera viu; à direita, cada mancha doente pintada pela IA (Figura 5 do artigo).</figcaption>
+          </figure>
+
+          <div class="case-copy">
+            <p class="case-body" data-i18n="case.body">No artigo do WVC 2018, treinamos a SegNet com ponderação de classes — peso muito maior para os pixels doentes, raríssimos na folha — e o modelo passou a localizar cada lesão onde ela realmente está.</p>
+
+            <div class="case-bars">
+              <div>
+                <div class="case-bar-head"><span data-i18n="case.bar1">Com a técnica do artigo (ponderação de classes)</span><strong>90%</strong></div>
+                <div class="case-bar-track"><div class="case-bar-fill" style="--largura:90%"></div></div>
+              </div>
+              <div>
+                <div class="case-bar-head"><span data-i18n="case.bar2">Método tradicional</span><strong>38,3%</strong></div>
+                <div class="case-bar-track"><div class="case-bar-fill case-bar-fraca" style="--largura:38.3%"></div></div>
+              </div>
+            </div>
+
+            <ul class="case-chips">
+              <li class="chip">SegNet</li>
+              <li class="chip" data-i18n="case.chip1">Ponderação de classes</li>
+              <li class="chip" data-i18n="case.chip2">330 imagens de lavoura</li>
+              <li class="chip" data-i18n="case.chip3">WVC 2018 · apresentação oral</li>
+            </ul>
+
+            <p class="case-bridge" data-i18n="case.bridge">Esse resultado nasceu na graduação (UFMS) e pavimentou o caminho até a visão computacional aplicada em Ambev Tech, Ecotrace e Petrobras — veja a trajetória logo abaixo.</p>
+
+            <div class="case-ctas">
+              <a class="btn btn-primary" href="https://plabiany-ops.github.io/olho-de-ra-wvc-2018/" target="_blank" rel="noopener noreferrer" data-i18n="case.ctaSite">Explorar o estudo interativo</a>
+              <a class="btn btn-ghost" href="https://plabiany-ops.github.io/olho-de-ra-wvc-2018/assets/artigo-wvc-2018.pdf" target="_blank" rel="noopener noreferrer" data-i18n="case.ctaPdf">Baixar o artigo (PDF)</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

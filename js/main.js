@@ -9,6 +9,25 @@ const I18N = {
     "nav.experience": "Experiência",
     "nav.articles": "Artigos",
     "nav.contact": "Contato",
+    "nav.featured": "Projeto",
+    "case.eyebrow": "★ Projeto em destaque",
+    "case.title": "Olho-de-rã na soja: quando o computador aprende a enxergar a doença",
+    "case.lead": "Uma doença que mancha as folhas da soja e derruba a produção encontrou um adversário inesperado: uma rede neural treinada para pintar, ponto por ponto, onde está o problema.",
+    "case.before": "Foto original",
+    "case.after": "Detecção da IA",
+    "case.caption": "Arraste a barrinha: à esquerda, a folha como a câmera viu; à direita, cada mancha doente pintada pela IA (Figura 5 do artigo).",
+    "case.body": "No artigo do WVC 2018, treinamos a SegNet com ponderação de classes — peso muito maior para os pixels doentes, raríssimos na folha — e o modelo passou a localizar cada lesão onde ela realmente está.",
+    "case.bar1": "Com a técnica do artigo (ponderação de classes)",
+    "case.bar2": "Método tradicional",
+    "case.chip1": "Ponderação de classes",
+    "case.chip2": "330 imagens de lavoura",
+    "case.chip3": "WVC 2018 · apresentação oral",
+    "case.bridge": "Esse resultado nasceu na graduação (UFMS) e pavimentou o caminho até a visão computacional aplicada em Ambev Tech, Ecotrace e Petrobras — veja a trajetória logo abaixo.",
+    "case.ctaSite": "Explorar o estudo interativo",
+    "case.ctaPdf": "Baixar o artigo (PDF)",
+    "case.sliderLabel": "Arraste para comparar a foto original com a detecção da doença na folha de soja",
+    "case.imgAfterAlt": "Mesma folha de soja com cada mancha doente pintada de vermelho pela rede neural",
+    "articles.featuredCta": "Ver o estudo interativo",
     "menu.open": "Abrir menu",
     "menu.close": "Fechar menu",
     "hero.eyebrow": "Olá, eu sou",
@@ -60,6 +79,25 @@ const I18N = {
     "nav.experience": "Experience",
     "nav.articles": "Articles",
     "nav.contact": "Contact",
+    "nav.featured": "Project",
+    "case.eyebrow": "★ Featured project",
+    "case.title": "Frogeye leaf spot in soybeans: when the computer learns to see the disease",
+    "case.lead": "A disease that stains soybean leaves and cuts yields met an unexpected opponent: a neural network trained to paint, point by point, exactly where the problem is.",
+    "case.before": "Original photo",
+    "case.after": "AI detection",
+    "case.caption": "Drag the bar: on the left, the leaf as the camera saw it; on the right, every diseased spot painted by the AI (Figure 5 of the paper).",
+    "case.body": "In the WVC 2018 paper, we trained SegNet with class weighting — much higher weight for diseased pixels, which are extremely rare in a leaf — and the model learned to locate each lesion where it actually is.",
+    "case.bar1": "With the paper's technique (class weighting)",
+    "case.bar2": "Traditional method",
+    "case.chip1": "Class weighting",
+    "case.chip2": "330 field images",
+    "case.chip3": "WVC 2018 · oral presentation",
+    "case.bridge": "This result began as undergraduate research (UFMS) and paved the way to applied computer vision at Ambev Tech, Ecotrace and Petrobras — see the journey below.",
+    "case.ctaSite": "Explore the interactive study",
+    "case.ctaPdf": "Download the paper (PDF)",
+    "case.sliderLabel": "Drag to compare the original photo with the disease detection on the soybean leaf",
+    "case.imgAfterAlt": "Same soybean leaf with every diseased spot painted red by the neural network",
+    "articles.featuredCta": "See the interactive study",
     "menu.open": "Open menu",
     "menu.close": "Close menu",
     "hero.eyebrow": "Hello, I am",
@@ -170,8 +208,8 @@ const DATA = {
       { title: "Transformers for mapping burned areas in Brazilian Pantanal and Amazon with PlanetScope imagery", authors: "Diogo Nunes Gonçalves, José Marcato Junior, André Caceres Carrilho, Plabiany Rodrigo Acosta, Ana Paula Marques Ramos, Felipe David Georges Gomes, Lucas Prado Osco, Maxwell da Rosa Oliveira, José Augusto Correa Martins, Geraldo Alves Damasceno Júnior, Márcio Santos de Araújo, Jonathan Li, Fábio Roque, Leonardo de Faria Peres, Wesley Nunes Gonçalves, Renata Libonati", journal: "Aceito pela Revista Internacional de Observação da Terra Aplicada e Geoinformação" },
       { title: "Counting and Locating High-Density Objects Using Convolutional Neural Network", authors: "Mauro dos Santos de Arruda, Lucas Prado Osco, Plabiany Rodrigo Acosta, Diogo Nunes Gonçalves, José Marcato Junior, Ana Paula Marques Ramos, Edson Takashi Matsubara, Zhipeng Luo, Jonathan Li, Jonathan de Andrade Silva, Wesley Nunes Gonçalves", journal: "Aceito pela revista internacional Expert Systems with Applications Magazine" },
       { title: "Using a convolutional neural network for fingerling counting: A multi-task learning approach", authors: "Diogo Nunes Gonçalves, Plabiany Rodrigo Acosta, Ana Paula Marques Ramos, Lucas Prado Osco, Danielle Elis Garcia Furuya, Michelle Taís Garcia Furuya, Jonathan Li, José Marcato Junior, Hemerson Pistori, Wesley Nunes Gonçalves", journal: "Aceito pela revista internacional Aquaculture Magazine" },
-      { title: "Convolutional neural network applied in the detection of Frogeye leaf spot in soybeans", authors: "Plabiany Rodrigo Acosta, Murilo Gonazaga de Oliveira, Patrik Olã Bressan e Wesley Nunes Gonçalves", journal: "Aceito para apresentação oral e publicação nos anais do WVC2018 (XIV Computer Vision Workshop)" },
-      { title: "Weed recognition using convolutional neural networks", authors: "Murilo Gonazaga de Oliveira, Plabiany Rodrigo Acosta, Patrik Olã Bressan e Wesley Nunes Gonçalves", journal: "Aceito para apresentação oral e publicação nos anais do WVC2018 (XIV Computer Vision Workshop)" },
+      { title: "Convolutional neural network applied in the detection of Frogeye leaf spot in soybeans", authors: "Plabiany Rodrigo Acosta, Murilo Gonzaga de Oliveira, Patrik Olã Bressan e Wesley Nunes Gonçalves", journal: "Aceito para apresentação oral e publicação nos anais do WVC2018 (XIV Computer Vision Workshop)", link: "https://plabiany-ops.github.io/olho-de-ra-wvc-2018/" },
+      { title: "Weed recognition using convolutional neural networks", authors: "Murilo Gonzaga de Oliveira, Plabiany Rodrigo Acosta, Patrik Olã Bressan e Wesley Nunes Gonçalves", journal: "Aceito para apresentação oral e publicação nos anais do WVC2018 (XIV Computer Vision Workshop)" },
       { title: "Parallel Computing: Unplugging to Learn", authors: "Anderson C. Lima, Daniel Bailo, Thiago Carvalho, Jose Filipe R. Rodrigues, Plabiany Rodrigo Acosta e Wellington M. Aquino", journal: "Aceito para publicação na 13ª edição do LACLO - Conferência Latino-Americana de Tecnologias de Aprendizagem" }
     ],
     idioms: [
@@ -246,8 +284,8 @@ const DATA = {
       { title: "Transformers for mapping burned areas in Brazilian Pantanal and Amazon with PlanetScope imagery", authors: "Diogo Nunes Gonçalves, José Marcato Junior, André Caceres Carrilho, Plabiany Rodrigo Acosta, Ana Paula Marques Ramos, Felipe David Georges Gomes, Lucas Prado Osco, Maxwell da Rosa Oliveira, José Augusto Correa Martins, Geraldo Alves Damasceno Júnior, Márcio Santos de Araújo, Jonathan Li, Fábio Roque, Leonardo de Faria Peres, Wesley Nunes Gonçalves, Renata Libonati", journal: "Accepted by the International Journal of Applied Earth Observation and Geoinformation" },
       { title: "Counting and Locating High-Density Objects Using Convolutional Neural Network", authors: "Mauro dos Santos de Arruda, Lucas Prado Osco, Plabiany Rodrigo Acosta, Diogo Nunes Gonçalves, José Marcato Junior, Ana Paula Marques Ramos, Edson Takashi Matsubara, Zhipeng Luo, Jonathan Li, Jonathan de Andrade Silva, Wesley Nunes Gonçalves", journal: "Accepted by the international journal Expert Systems with Applications Magazine" },
       { title: "Using a convolutional neural network for fingerling counting: A multi-task learning approach", authors: "Diogo Nunes Gonçalves, Plabiany Rodrigo Acosta, Ana Paula Marques Ramos, Lucas Prado Osco, Danielle Elis Garcia Furuya, Michelle Taís Garcia Furuya, Jonathan Li, José Marcato Junior, Hemerson Pistori, Wesley Nunes Gonçalves", journal: "Accepted by the international journal Aquaculture Magazine" },
-      { title: "Convolutional neural network applied in the detection of Frogeye leaf spot in soybeans", authors: "Plabiany Rodrigo Acosta, Murilo Gonazaga de Oliveira, Patrik Olã Bressan and Wesley Nunes Gonçalves", journal: "Accepted for oral presentation and publication at WVC2018 (XIV Computer Vision Workshop)" },
-      { title: "Weed recognition using convolutional neural networks", authors: "Murilo Gonazaga de Oliveira, Plabiany Rodrigo Acosta, Patrik Olã Bressan and Wesley Nunes Gonçalves", journal: "Accepted for oral presentation and publication at WVC2018 (XIV Computer Vision Workshop)" },
+      { title: "Convolutional neural network applied in the detection of Frogeye leaf spot in soybeans", authors: "Plabiany Rodrigo Acosta, Murilo Gonzaga de Oliveira, Patrik Olã Bressan and Wesley Nunes Gonçalves", journal: "Accepted for oral presentation and publication at WVC2018 (XIV Computer Vision Workshop)", link: "https://plabiany-ops.github.io/olho-de-ra-wvc-2018/" },
+      { title: "Weed recognition using convolutional neural networks", authors: "Murilo Gonzaga de Oliveira, Plabiany Rodrigo Acosta, Patrik Olã Bressan and Wesley Nunes Gonçalves", journal: "Accepted for oral presentation and publication at WVC2018 (XIV Computer Vision Workshop)" },
       { title: "Parallel Computing: Unplugging to Learn", authors: "Anderson C. Lima, Daniel Bailo, Thiago Carvalho, Jose Filipe R. Rodrigues, Plabiany Rodrigo Acosta and Wellington M. Aquino", journal: "Accepted for publication at the 13th edition of LACLO - Latin American Conference on Learning Technologies" }
     ],
     idioms: [
@@ -296,6 +334,9 @@ function applyLabels() {
   });
   document.querySelectorAll("[data-i18n-title]").forEach((el) => {
     el.setAttribute("title", t(el.dataset.i18nTitle));
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    el.setAttribute("alt", t(el.dataset.i18nAlt));
   });
   document.title = t("title");
   document.documentElement.lang = state.lang === "pt" ? "pt-BR" : "en";
@@ -379,6 +420,7 @@ function renderArticles() {
       <h3 class="article-title">${a.title}</h3>
       <p class="article-authors">${a.authors}</p>
       <span class="article-journal">${a.journal}</span>
+      ${a.link ? `<a class="article-link" href="${a.link}" target="_blank" rel="noopener noreferrer">${t("articles.featuredCta")} ↗</a>` : ""}
     </article>`).join("");
 }
 
@@ -468,6 +510,15 @@ function setLang(lang) {
   renderAll();
 }
 
+function initCaseSlider() {
+  const range = $("#caseRange");
+  const slider = $("#caseSlider");
+  if (!range || !slider) return;
+  const update = () => slider.style.setProperty("--pos", range.value + "%");
+  range.addEventListener("input", update);
+  update();
+}
+
 function initScrollspy() {
   const sections = document.querySelectorAll("main section[id]");
   const links = document.querySelectorAll(".nav-links a");
@@ -512,6 +563,7 @@ function init() {
     }
   });
 
+  initCaseSlider();
   initScrollspy();
 }
 
