@@ -150,7 +150,7 @@ const DATA = {
       "Cientista de Dados",
       "Engenheiro de Deep Learning"
     ],
-    about: "Estudo redes neurais há 8 anos, desde as redes neurais clássicas de Aprendizado de Máquina até as redes consideradas estado da arte nos últimos anos. Meu foco nos estudos sempre foi direcionado para redes de Aprendizado Profundo e capacitação em Visão Computacional. No último ano tenho trabalhado com ferramentas de Visão Computacional para detecção de objetos e classificação de imagens. Para entender, treinar e coletar métricas dessas redes neurais, é necessário conhecimento aprofundado de estatística. Prazer, meu nome é Plabiany Rodrigo Acosta, sou Cientista de Dados e Pesquisador.",
+    about: "Engenheiro de IA Generativa e Machine Learning, Mestre em Ciência da Computação (UFMS). Há mais de 8 anos pesquiso e desenvolvo redes neurais — do ML clássico ao Deep Learning estado da arte — com foco em Visão Computacional, LLMs/RAG e PLN. Na indústria: Petrobras/Pix Force (detecção de EPIs), Ambev Tech (YOLOv5; projeto no BeerGarage, Califórnia), Ecotrace (96% detecção de carcaças, 94% nível de gordura) e o sistema AURA na MSGÁS. Sou Plabiany Rodrigo Acosta.",
     stats: [
       { value: "8+", labelKey: "stat.1" },
       { value: "11", labelKey: "stat.2" },
@@ -192,11 +192,11 @@ const DATA = {
       cloud: ["Microsoft Azure", "Databricks", "MLflow", "Azure ML", "Google Cloud Platform", "Google Colab", "AWS", "Git"]
     },
     experiences: [
-      { period: "2025–2026", role: "Assessor do Diretor Presidente", company: "Companhia de Gás do Mato Grosso do Sul — MSGÁS", location: "Campo Grande - MS", desc: "Desenvolvimento de Dashboards para Orçamentos Internos - construção do sistema de Orçamento para o RH.", tech: ["Django", "OpenCode", "IA — Gemini", "Big Pickle", "NVIDIA Models"] },
+      { period: "2025–2026", role: "Assessor do Diretor Presidente", company: "Companhia de Gás do Mato Grosso do Sul — MSGÁS", location: "Campo Grande - MS", desc: "Desenvolvimento de Dashboards para Orçamentos Internos - construção do sistema de Orçamento para o RH.", tech: ["Django", "OpenCode", "IA — Gemini", "NVIDIA Models"] },
       { period: "2025", role: "Desenvolvedor de Visão Computacional", company: "Pix Force · atuação na PETROBRAS", location: "Porto Alegre", desc: "Desenvolvimento de métodos de Aprendizado de Máquina para detecção e classificação de imagens - detecção de EPIs.", tech: ["Deep Learning", "D-fine"] },
-      { period: "2024–2025", role: "Engenheiro de Machine Learning", company: "Ecotrace Halal Solutions", location: "Vinhedo - São Paulo", desc: "P&D de métodos de ML para reconhecimento de textos e classificação de imagens - classificação do nível de gordura em carcaças de gado e classificação de textos para o abate HALAL.", tech: ["Deep Learning", "YOLOv8", "LLM", "NLP", "Chat-GPT"] },
-      { period: "2023", role: "Engenheiro de Machine Learning", company: "Alfaneo Inteligência Artificial", location: "Campo Grande - MS", desc: "Pesquisa e Desenvolvimento de métodos de ML para reconhecimento de textos - detecção e classificação de frases em português.", tech: ["LLM", "NLP", "Chat-GPT"] },
-      { period: "2022–2023", role: "Cientista de Dados e P&D", company: "AMBEV TECH — AB-INBEV", location: "Blumenau - SC", desc: "Pesquisa de métodos de Inteligência Artificial, Machine Learning e Deep Learning - detecção e classificação de produtos AMBEV com YOLOv5.", tech: ["Deep Learning", "YOLOv5"] },
+      { period: "2024–2025", role: "Engenheiro de Machine Learning", company: "Ecotrace Halal Solutions", location: "Vinhedo - São Paulo", desc: "P&D de métodos de ML para reconhecimento de textos e classificação de imagens - classificação do nível de gordura em carcaças de gado (96% de acertos na detecção de carcaças e 94% na classificação do nível de gordura) e classificação de textos para o abate HALAL.", tech: ["Deep Learning", "YOLOv8", "LLM", "NLP", "LLMs (GPT)"] },
+      { period: "2023", role: "Engenheiro de Machine Learning", company: "Alfaneo Inteligência Artificial", location: "Campo Grande - MS", desc: "Pesquisa e Desenvolvimento de métodos de ML para reconhecimento de textos - detecção e classificação de frases em português.", tech: ["LLM", "NLP", "LLMs (GPT)"] },
+      { period: "2022–2023", role: "Cientista de Dados e P&D", company: "AMBEV TECH — AB-INBEV", location: "Blumenau - SC", desc: "Pesquisa de métodos de Inteligência Artificial, Machine Learning e Deep Learning - detecção e classificação de produtos AMBEV com YOLOv5. Projeto levado ao BeerGarage, hub de inovação da AB InBev na Califórnia (EUA).", tech: ["Deep Learning", "YOLOv5"] },
       { period: "2021–2022", role: "Cientista de Dados e P&D", company: "Indext Soluções Tecnológicas · UFMS", location: "Campo Grande - MS", desc: "Pesquisa de métodos de Machine Learning para estimativa de índices de vegetação.", tech: [] },
       { period: "2020–2021", role: "Bolsista de Pesquisa CAPES", company: "Mestrado em Ciência da Computação · FACOM/UFMS", location: "Campo Grande - MS", desc: "Pesquisa acadêmica em Ciência da Computação.", tech: [] },
       { period: "2015–2018", role: "Bolsista Permanência — Pesquisador", company: "Bacharelado em Ciência da Computação · CPPP/UFMS", location: "Ponta Porã - MS", desc: "Pesquisa em Ciência da Computação durante a graduação.", tech: [] },
@@ -226,7 +226,7 @@ const DATA = {
       "Data Scientist",
       "Deep Learning Engineer"
     ],
-    about: "In the last 8 years I have been studying neural networks in general, from the classic Machine Learning neural networks, to the neural networks considered the state of the art in recent years. My focus in studies has always been directed towards Deep Learning and Computer Vision networks. In the last year I have been working with Computer Vision tools for object detection and image classification. To understand, train and collect metrics from these neural networks, in-depth statistical knowledge is required. Pleasure my name is Plabiany Rodrigo Acosta, I am a Data Scientist and Researcher.",
+    about: "Generative AI & Machine Learning Engineer, M.S. in Computer Science (UFMS). For 8+ years I have researched and built neural networks — from classic ML to state-of-the-art Deep Learning — focusing on Computer Vision, LLMs/RAG and NLP. In industry: Petrobras/Pix Force (PPE detection), Ambev Tech (YOLOv5; project at BeerGarage, California), Ecotrace (96% carcass detection, 94% fat grading) and the AURA system at MSGÁS. I'm Plabiany Rodrigo Acosta.",
     stats: [
       { value: "8+", labelKey: "stat.1" },
       { value: "11", labelKey: "stat.2" },
@@ -268,11 +268,11 @@ const DATA = {
       cloud: ["Microsoft Azure", "Databricks", "MLflow", "Azure ML", "Google Cloud Platform", "Google Colab", "AWS", "Git"]
     },
     experiences: [
-      { period: "2025–2026", role: "Advisor to the Chairman", company: "Mato Grosso do Sul Gas Company — MSGÁS", location: "Campo Grande - MS", desc: "Development of Dashboards for Internal Budgets - construction of the Budget system for HR.", tech: ["Django", "OpenCode", "AI — Gemini", "Big Pickle", "NVIDIA Models"] },
+      { period: "2025–2026", role: "Advisor to the Chairman", company: "Mato Grosso do Sul Gas Company — MSGÁS", location: "Campo Grande - MS", desc: "Development of Dashboards for Internal Budgets - construction of the Budget system for HR.", tech: ["Django", "OpenCode", "AI — Gemini", "NVIDIA Models"] },
       { period: "2025", role: "Computer Vision Developer", company: "Pix Force · working with PETROBRAS", location: "Porto Alegre", desc: "Development of Machine Learning methods for image detection and classification - detection of PPEs.", tech: ["Deep Learning", "D-fine"] },
-      { period: "2024–2025", role: "Machine Learning Engineer", company: "Ecotrace Halal Solutions", location: "Vinhedo - São Paulo", desc: "R&D of Machine Learning methods for text recognition and image classification - classification of fat level in cattle carcasses and text classification for HALAL slaughter.", tech: ["Deep Learning", "YOLOv8", "LLM", "NLP", "Chat-GPT"] },
-      { period: "2023", role: "Machine Learning Engineer", company: "Alfaneo Artificial Intelligence", location: "Campo Grande - MS", desc: "Research and Development of Machine Learning methods for text recognition - detection and classification of phrases in Portuguese.", tech: ["LLM", "NLP", "Chat-GPT"] },
-      { period: "2022–2023", role: "Data Scientist and R&D", company: "AMBEV TECH — AB-INBEV", location: "Blumenau - SC", desc: "Research of Artificial Intelligence, Machine Learning and Deep Learning methods - detection and classification of AMBEV products using YOLOv5.", tech: ["Deep Learning", "YOLOv5"] },
+      { period: "2024–2025", role: "Machine Learning Engineer", company: "Ecotrace Halal Solutions", location: "Vinhedo - São Paulo", desc: "R&D of Machine Learning methods for text recognition and image classification - fat-level classification in cattle carcasses (96% accuracy in carcass detection and 94% in fat-level classification) and text classification for HALAL slaughter.", tech: ["Deep Learning", "YOLOv8", "LLM", "NLP", "LLMs (GPT)"] },
+      { period: "2023", role: "Machine Learning Engineer", company: "Alfaneo Artificial Intelligence", location: "Campo Grande - MS", desc: "Research and Development of Machine Learning methods for text recognition - detection and classification of phrases in Portuguese.", tech: ["LLM", "NLP", "LLMs (GPT)"] },
+      { period: "2022–2023", role: "Data Scientist and R&D", company: "AMBEV TECH — AB-INBEV", location: "Blumenau - SC", desc: "Research of Artificial Intelligence, Machine Learning and Deep Learning methods - detection and classification of AMBEV products using YOLOv5. Project taken to BeerGarage, AB InBev's innovation hub in California (USA).", tech: ["Deep Learning", "YOLOv5"] },
       { period: "2021–2022", role: "Data Scientist and R&D", company: "Indext Soluções Tecnológicas · UFMS", location: "Campo Grande - MS", desc: "Research of Machine Learning methods for estimating vegetation indices.", tech: [] },
       { period: "2020–2021", role: "CAPES Research Scholarship", company: "Master's Degree in Computer Science · FACOM/UFMS", location: "Campo Grande - MS", desc: "Academic research in Computer Science.", tech: [] },
       { period: "2015–2018", role: "Permanence Scholarship — Researcher", company: "Bachelor's Degree in Computer Science · CPPP/UFMS", location: "Ponta Porã - MS", desc: "Research in Computer Science during the undergraduate degree.", tech: [] },
@@ -297,11 +297,10 @@ const DATA = {
 };
 
 const CONTACT = [
-  { icon: "pin", labelKey: "contact.location", value: "Rua Adilon de Souza Nogueira, 946 · 79.072-405 · Campo Grande - MS · Brasil" },
-  { icon: "calendar", labelKey: "contact.birth", value: "10/09/1993" },
+  { icon: "pin", labelKey: "contact.location", value: "Campo Grande, MS · Brasil" },
   { icon: "phone", labelKey: "contact.phone", value: "+55 (67) 9 8418 2556", href: "tel:+5567984182556" },
   { icon: "mail", labelKey: "contact.email", value: "plabiany@gmail.com", href: "mailto:plabiany@gmail.com" },
-  { icon: "globe", labelKey: "contact.website", value: "plabiany.github.io", href: "https://plabiany.github.io" },
+  { icon: "globe", labelKey: "contact.website", value: "plabiany-ops.github.io/curriculo", href: "https://plabiany-ops.github.io/curriculo/" },
   { icon: "cap", labelKey: "contact.lattes", value: "lattes.cnpq.br/6245960124365115", href: "https://lattes.cnpq.br/6245960124365115" }
 ];
 
@@ -384,13 +383,7 @@ function renderSkills() {
   $("#skillLib").innerHTML = s.libraries.map((l) => `<span class="chip">${l}</span>`).join("");
   $("#skillCloud").innerHTML = s.cloud.map((c) => `<span class="chip">${c}</span>`).join("");
 
-  $("#skillLang").innerHTML = s.languages.map((l, idx) => `
-    <div class="bar-item">
-      <div class="bar-head"><span>${l.name}</span><em>${l.level}</em></div>
-      <div class="bar-track">
-        <div class="bar-fill" data-level="${l.level}" data-delay="${idx * 0.06}"></div>
-      </div>
-    </div>`).join("");
+  $("#skillLang").innerHTML = s.languages.map((l) => `<span class="chip">${l.name}</span>`).join("");
 }
 
 function renderTimeline() {
@@ -439,8 +432,7 @@ function renderIdioms() {
 function renderContact() {
   const box = $("#contactGrid");
   box.innerHTML = CONTACT.map((c) => {
-    const isWebsite = c.labelKey === "contact.website";
-    const value = isWebsite ? "Em construção... Em Breve você verá" : c.value;
+    const value = c.value;
 
     const inner = `
       <span class="contact-ico">${ICONS[c.icon]}</span>
